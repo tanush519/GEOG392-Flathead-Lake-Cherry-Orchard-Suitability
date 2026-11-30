@@ -1,0 +1,166 @@
+{
+  "status": "final slope criteria, written before orchard slopes were examined; not independently validated",
+  "input": "data/processed/slope_deg_30m.tif (mean of 10 m Horn slope, degrees), converted to percent = tan(deg) x 100",
+  "breakpoints_percent_to_score": [
+    [
+      0,
+      0.75
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      8,
+      1
+    ],
+    [
+      10,
+      0.75
+    ],
+    [
+      25,
+      0
+    ]
+  ],
+  "breakpoints_degrees": [
+    [
+      0.0,
+      0.75
+    ],
+    [
+      2.29,
+      1
+    ],
+    [
+      4.57,
+      1
+    ],
+    [
+      5.71,
+      0.75
+    ],
+    [
+      14.04,
+      0
+    ]
+  ],
+  "published": {
+    "ideal 4-8%": "UVM Extension apple guide (verified); Penn State Extension (reported, not verified)",
+    "machinery difficult above 10%": "UVM Extension apple guide (verified); Penn State (reported)",
+    "avoid low ground, allow cold-air drainage": "Virginia Cooperative Extension 422-018 (verified, no number)"
+  },
+  "assumptions": {
+    "flat land 0%": "0.75 (workable; weaker cold-air drainage; lake moderates frost)",
+    "8-10%": "declines 1.0 to 0.75",
+    "10-25%": "declines 0.75 to 0; 25% (14.0 deg) as zero is an assumption"
+  },
+  "variants": {
+    "Primary: ideal 4-8%, zero at 25%": [
+      [
+        0,
+        0.75
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        10,
+        0.75
+      ],
+      [
+        25,
+        0
+      ]
+    ],
+    "Stricter: zero at 20%": [
+      [
+        0,
+        0.75
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        10,
+        0.75
+      ],
+      [
+        20,
+        0
+      ]
+    ],
+    "Looser: zero at 35%": [
+      [
+        0,
+        0.75
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        10,
+        0.75
+      ],
+      [
+        35,
+        0
+      ]
+    ],
+    "No flat-land penalty": [
+      [
+        0,
+        1
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        10,
+        0.75
+      ],
+      [
+        25,
+        0
+      ]
+    ],
+    "Primary rule, slope from 30 m DEM": [
+      [
+        0,
+        0.75
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        10,
+        0.75
+      ],
+      [
+        25,
+        0
+      ]
+    ]
+  }
+}

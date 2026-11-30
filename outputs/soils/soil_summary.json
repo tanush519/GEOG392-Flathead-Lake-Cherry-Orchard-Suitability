@@ -1,0 +1,26 @@
+{
+  "status": "final soil criteria; scores combined with climate and slope in the four-factor model",
+  "orchard_cells_30m": 1752,
+  "orchards_with_soil_cells": 60,
+  "distinct_dominant_map_units_at_orchards": 13,
+  "median_ph_orchard_cells": 6.19,
+  "median_ph_other_shoreline": 7.0,
+  "study_area_km2_rated": 119.6,
+  "criteria": {
+    "ph": {
+      "ideal_low": 6.0,
+      "ideal_high": 7.0,
+      "zero_low": 5.0,
+      "zero_high": 8.0
+    },
+    "drainage": {
+      "Well drained": 1.0,
+      "Moderately well drained": 0.7,
+      "Somewhat excessively drained": 0.7,
+      "Excessively drained": 0.4,
+      "Somewhat poorly drained": 0.2,
+      "Poorly drained": 0.0,
+      "Very poorly drained": 0.0
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "study_cells": 132870,
+  "slope_missing_in_study": 0,
+  "orchards_with_zone_cells": 60,
+  "orchards_total": 66,
+  "orchard_10m_cells_missing_slope": 0,
+  "study_mean_deg": 9.282997131347656,
+  "study_median_deg": 7.708710193634033,
+  "orchard_median_of_means_deg": 6.369999885559082,
+  "pct_study_over_25pct_slope": 23.74426130804546,
+  "pct_study_over_10pct_slope": 60.990441785203586,
+  "bootstrap_draws": 2000
+}

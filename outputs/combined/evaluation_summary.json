@@ -1,0 +1,8 @@
+{
+  "orchards_evaluated": 60,
+  "orchard_prism_groups": 20,
+  "rated_cells_evaluated": 127808,
+  "local_background_cells": 21769,
+  "cells_with_zero_tmin_score_that_pass_climate_gate": 424,
+  "bootstrap_draws": 2000
+}

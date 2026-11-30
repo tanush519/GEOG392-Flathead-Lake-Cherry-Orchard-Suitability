@@ -1,0 +1,51 @@
+USGS 3D Elevation Program (3DEP), 1/3 arc-second (~10 m) seamless DEM, bare earth.
+Units: metres; vertical datum NAVD88; horizontal NAD83 geographic (EPSG:4269). Public domain (USGS).
+Accessed from the USGS National Map staged products bucket ('current' tiles), window read only.
+USGS reports ~0.82 m RMSE absolute vertical accuracy for this product in the conterminous US (2022 FAQ);
+local accuracy varies with source data, relief and land cover.
+
+{
+  "downloaded": "2026-11-29",
+  "bounds_deg": [
+    -114.3726586088592,
+    47.672478447732445,
+    -113.99208189380626,
+    48.10956710942834
+  ],
+  "shape": [
+    4721,
+    4110
+  ],
+  "missing_cells": 372959,
+  "elev_min_m": 818.8900146484375,
+  "elev_max_m": 2063.084716796875,
+  "sha256": "c7ba0204e6863689da3e9da4a7b4cc69d4edcd9ff3499dbc9d96973c81cffd9a",
+  "tiles": [
+    {
+      "tile": "n48w115",
+      "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/13/TIFF/current/n48w115/USGS_13_n48w115.tif",
+      "Last-Modified": "Tue, 10 Dec 2024 18:45:05 GMT",
+      "ETag": "\"d4aecf2521b69b37fabfd7485b57b6e9-80\"",
+      "Content-Length": "418355281",
+      "res_deg": [
+        9.25925927753796e-05,
+        9.25925927753796e-05
+      ],
+      "nodata": -999999.0,
+      "dtype": "float32"
+    },
+    {
+      "tile": "n49w115",
+      "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/13/TIFF/current/n49w115/USGS_13_n49w115.tif",
+      "Last-Modified": "Thu, 06 Aug 2026 20:04:55 GMT",
+      "ETag": "\"6a43ab544ace27b9dd57baafe2b6f69e-83\"",
+      "Content-Length": "430515075",
+      "res_deg": [
+        9.25925927753796e-05,
+        9.259259269220167e-05
+      ],
+      "nodata": -999999.0,
+      "dtype": "float32"
+    }
+  ]
+}

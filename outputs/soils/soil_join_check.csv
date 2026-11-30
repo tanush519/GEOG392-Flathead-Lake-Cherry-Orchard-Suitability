@@ -1,0 +1,8 @@
+check,map_units,pct_study_area
+map units in raster,156,100.0
+with drainage class,148,96.19
+missing drainage class,8,3.81
+with pH,151,95.58
+missing pH,5,4.42
+with both,147,94.79
+pH from <50% of the unit,5,2.64

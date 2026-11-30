@@ -1,0 +1,8 @@
+class,three_factor_pct_zone,four_factor_pct_zone,four_factor_excl25_pct_zone
+Lower <0.50,0.1,0.1,0.0
+Moderate 0.50-0.74,13.9,30.9,13.7
+High 0.75-0.89,23.5,43.2,36.8
+Highest >=0.90,53.0,16.4,16.4
+Excluded poor drainage,5.6,5.6,5.6
+Not rated,3.8,3.8,3.8
+Excluded slope >=25% (sensitivity only),0.0,0.0,23.6

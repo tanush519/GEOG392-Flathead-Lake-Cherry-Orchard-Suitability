@@ -1,0 +1,20 @@
+gNATSGO (USDA-NRCS, July 2020 release) 10 m mukey raster, ESRI:102039
+Distributor: Microsoft Planetary Computer, STAC collection 'gnatsgo-rasters' (CC0-1.0)
+Retrieved: windows over the study area, via https://planetarycomputer.microsoft.com/api/stac/v1
+Tiles:
+  conus_-1536955_3055265_-1373115_2891425  https://soils.blob.core.windows.net/gnatsgo/july2020/tiles/conus_-1536955_3055265_-1373115_2891425/mukey_conus_-1536955_3055265_-1373115_2891425.tif  crs=ESRI:102039 res=(10.0, 10.0) nodata=2147483647.0 dtype=int32
+  conus_-1536955_2891425_-1373115_2727585  https://soils.blob.core.windows.net/gnatsgo/july2020/tiles/conus_-1536955_2891425_-1373115_2727585/mukey_conus_-1536955_2891425_-1373115_2727585.tif  crs=ESRI:102039 res=(10.0, 10.0) nodata=2147483647.0 dtype=int32
+  conus_-1373115_3055265_-1209275_2891425  https://soils.blob.core.windows.net/gnatsgo/july2020/tiles/conus_-1373115_3055265_-1209275_2891425/mukey_conus_-1373115_3055265_-1209275_2891425.tif  crs=ESRI:102039 res=(10.0, 10.0) nodata=2147483647.0 dtype=int32
+  conus_-1373115_2891425_-1209275_2727585  https://soils.blob.core.windows.net/gnatsgo/july2020/tiles/conus_-1373115_2891425_-1209275_2727585/mukey_conus_-1373115_2891425_-1209275_2727585.tif  crs=ESRI:102039 res=(10.0, 10.0) nodata=2147483647.0 dtype=int32
+Why this source: USDA Soil Data Access and Web Soil Survey returned HTTP 502/504 on 2026-11-17.
+gNATSGO = SSURGO where SSURGO exists, STATSGO2 only where SSURGO is missing (confirmed: soil_legend.csv lists only MT617, MT618, MT619, MT629).
+
+Attribute tables (retrieved 2026-11-18, gNATSGO July 2020, CC0-1.0):
+  legend, mapunit, muaggatt, component: https://soils.blob.core.windows.net/gnatsgo/july2020/parquet/<table>.parquet/part.0.parquet
+  chorizon, sacatalog: gNATSGO_MT.gdb inside https://soils.blob.core.windows.net/gnatsgo/july2020/gnatsgo-by-state/gNATSGO_MT.zip
+  Note: parquet chorizon state=MT contains 0 rows, so it was not used (chorizon_MT.parquet is kept only as evidence).
+  Access uses a short-lived anonymous token from https://planetarycomputer.microsoft.com/api/sas/v1/token/gnatsgo-tables
+Published scoring references:
+  Oregon State University Extension PNW 642: https://extension.oregonstate.edu/sites/extd8/files/catalog/auto/PNW642.pdf
+  University of Kentucky sweet cherry profile: https://publications.ca.uky.edu/sites/publications.ca.uky.edu/files/sweetcherry.pdf
+  Montana State University Extension EB0222: https://www.montana.edu/extension/powderriver/documents/treesshrubs/EB0222.pdf

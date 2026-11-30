@@ -1,0 +1,20 @@
+# Conda environment for the GEOG 392 Group 12 suitability workflow.
+# Create it with:  conda env create -f environment.yml
+# Then:            conda activate geog392
+# Versions are the ones the workflow was tested with (Nov 2026).
+name: geog392
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - geopandas=1.2.0
+  - rasterio=1.4.4
+  - shapely=2.1.2
+  - pyproj=3.7.2
+  - pyogrio=0.12.1
+  - pandas=2.3.3
+  - numpy=2.4.2
+  - scipy=1.17.0
+  - matplotlib=3.10.8
+  - pyarrow=26.0.1   # only needed to re-download soil tables (step 07)
+  - libgdal-core=3.12.2   # provides the gdaldem tool used by the slope check (step 21)

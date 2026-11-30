@@ -1,0 +1,22 @@
+{
+  "study_area": "2,000-ft shoreline buffer",
+  "native_prism_cells_in_study_area": 501,
+  "orchard_cells": 20,
+  "orchard_cells_overlapping_study_area": 20,
+  "in_sample": {
+    "orchard_cells_scoring_ge_cutoff": 20
+  },
+  "loco": {
+    "held_out_cells_scoring_ge_cutoff": 20,
+    "held_out_cells_scoring_1": 18,
+    "mean_held_out_score": 0.976
+  },
+  "selectivity": {
+    "share_of_cells_ge_cutoff": 1.0,
+    "share_of_cells_eq_1": 0.427,
+    "mean_background_score": 0.926,
+    "mean_orchard_cell_score": 1.0
+  },
+  "cutoff": 0.5,
+  "ppt_tmin_correlation_across_cells": -0.352
+}

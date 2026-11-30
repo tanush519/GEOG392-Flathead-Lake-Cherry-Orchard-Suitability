@@ -1,0 +1,16 @@
+Flathead Lake shoreline - provenance
+
+File:        flathead_lake_nhd.geojson  (494,129 bytes, EPSG:4269 NAD83)
+Downloaded:  2026-11-17
+Source:      USGS National Hydrography Dataset (NHD), The National Map
+             https://hydro.nationalmap.gov/arcgis/rest/services/nhd/MapServer/12  (Waterbody - Large Scale)
+Query:       OBJECTID = 2771882  (found with GNIS_NAME = 'Flathead Lake'; exactly 1 match)
+Feature:     Permanent_Identifier 60787405, GNIS_ID 00783514, FType 390 (Lake/Pond),
+             FCode 39004 (perennial), Resolution 2 (high, ~1:24,000), FDate 2011-09-02,
+             ReachCode 17010208000828, AREASQKM 494.734
+Checks:      1 valid Polygon; UTM 11N area 494.90 km2 (matches AREASQKM within 0.03%);
+             9,900 exterior vertices; 47 interior rings (islands; largest 8.78 km2 = Wild Horse Island)
+attrs.json:  the attribute-only query response used to identify the feature
+
+Note: NHD shows the mapped lake outline; Flathead Lake is regulated by Seli's Ksanka Qlispe' Dam,
+so the real water edge varies with lake level.

@@ -1,0 +1,56 @@
+{
+  "status": "Three-factor model (superseded by the four-factor model); weights are a modeling assumption; not validated",
+  "recommended": "R1 Equal: climate 1/3, drainage 1/3, pH 1/3",
+  "scenarios": {
+    "R1 Equal: climate 1/3, drainage 1/3, pH 1/3": {
+      "climate": 0.3333333333333333,
+      "drainage": 0.3333333333333333,
+      "pH": 0.3333333333333333
+    },
+    "R2 Climate-led: 50 / 25 / 25": {
+      "climate": 0.5,
+      "drainage": 0.25,
+      "pH": 0.25
+    },
+    "R3 Soil-led: 25 / 37.5 / 37.5": {
+      "climate": 0.25,
+      "drainage": 0.375,
+      "pH": 0.375
+    },
+    "R4 Climate 50 / pH 50 (drainage as exclusion only)": {
+      "climate": 0.5,
+      "drainage": 0,
+      "pH": 0.5
+    }
+  },
+  "rules": [
+    "not rated if drainage or pH missing (unless poorly drained) - unchanged",
+    "poorly and very poorly drained land excluded (score 0) - unchanged",
+    "no climate pass/fail gate; climate is a weighted factor",
+    "score = w_c x climate + w_d x drainage + w_p x pH"
+  ],
+  "normalization": "unchanged from step 11 (see outputs/combined/model_spec.json)",
+  "factor_range_on_scored_land": {
+    "climate": {
+      "min": 0.5,
+      "max": 1.0,
+      "sd": 0.07952612194373512
+    },
+    "drainage": {
+      "min": 0.2,
+      "max": 1.0,
+      "sd": 0.15484721917725455
+    },
+    "pH": {
+      "min": 0.0,
+      "max": 1.0,
+      "sd": 0.306847990639293
+    }
+  },
+  "map_change_original_to_recommended": {
+    "pct_scored_land_moved_down_a_class": 2.6,
+    "pct_scored_land_same_class": 84.1,
+    "pct_scored_land_moved_up_a_class": 13.3,
+    "spearman_original_vs_recommended": 0.901
+  }
+}

@@ -1,0 +1,5 @@
+class,name,cells,km2,pct_zone
+1,scored,120336,108.3,90.57
+2,excluded: poorly or very poorly drained,7472,6.72,5.62
+3,excluded: fails climate gate,0,0.0,0.0
+4,not rated: missing drainage or pH,5062,4.56,3.81

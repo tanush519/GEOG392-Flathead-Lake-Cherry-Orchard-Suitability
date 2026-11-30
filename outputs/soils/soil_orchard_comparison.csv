@@ -1,0 +1,6 @@
+class,name,orchard_area_pct,other_shoreline_pct,orchards_dominant_class_n
+1,"Best match: well drained, pH 6.0–7.0",77.6,39.1,45
+2,"Workable: adequate drainage, pH outside ideal",11.0,44.3,8
+3,Limited: drainage or pH marginal,11.2,7.1,7
+4,Poorly drained,0.2,5.7,0
+5,"Not rated (water, fill, no data)",0.0,3.9,0

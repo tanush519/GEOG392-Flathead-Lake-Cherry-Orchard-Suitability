@@ -1,0 +1,58 @@
+{
+  "status": "Four-factor model; equal weights final for this project (modeling assumption); not independently validated",
+  "rules": [
+    "not rated if drainage or pH missing (unless poorly drained) - unchanged",
+    "poorly and very poorly drained land excluded (score 0) - unchanged",
+    "score = 0.25 climate + 0.25 drainage + 0.25 pH + 0.25 slope"
+  ],
+  "slope_scoring": [
+    [
+      0,
+      0.75
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      8,
+      1
+    ],
+    [
+      10,
+      0.75
+    ],
+    [
+      25,
+      0
+    ]
+  ],
+  "sensitivity": "land with slope >= 25% also excluded (score 0)",
+  "normalization": "unchanged (outputs/combined/model_spec.json, outputs/slope/slope_scoring_spec.json)",
+  "score_stats": {
+    "three_factor": {
+      "mean": 0.89409728236574,
+      "median": 0.9488839914294461,
+      "p10": 0.7112539746048269,
+      "p90": 1.0,
+      "min": 0.397178977022018,
+      "max": 1.0
+    },
+    "four_factor": {
+      "mean": 0.7895560176320138,
+      "median": 0.7855545551097651,
+      "p10": 0.6449484919362642,
+      "p90": 0.9493124434874869,
+      "min": 0.37515000000000004,
+      "max": 1.0
+    }
+  },
+  "map_change_three_to_four": {
+    "pct_scored_land_down_a_class": 51.0,
+    "pct_scored_land_same_class": 44.5,
+    "pct_scored_land_up_a_class": 4.5,
+    "spearman_three_vs_four": 0.502,
+    "pct_scored_land_slope_over_25pct": 26.1,
+    "pct_highest_three_that_stay_highest": 28.7
+  }
+}

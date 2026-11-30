@@ -1,0 +1,570 @@
+mukey,cokey,compname,compkind,comppct_r,majcompflag,drainagecl,slope_r,taxreaction
+616096,19580734,Andeptic Cryoboralfs,Taxon above family,80,True,,15.0,
+617088,19578901,Andic Cryochrepts,Taxon above family,45,True,,75.0,
+617088,19578902,Andeptic Cryoboralfs,Taxon above family,35,True,,75.0,
+144788,19575813,Poorly drained soils,,25,False,Poorly drained,,
+144788,19575814,Alluvial land,Family,75,True,Poorly drained,2.0,not used
+144803,19574671,Blanchard,Series,80,True,Excessively drained,33.0,not used
+144803,19574672,Nonhydric,,20,False,,,
+144809,19575141,Somewhat poorly drained soils,,10,False,,,
+144809,19575142,Chamokane,Series,40,True,Moderately well drained,5.0,not used
+144809,19575143,Chamokane,Series,50,True,Moderately well drained,5.0,not used
+144811,19575823,Somewhat poorly drained soils,,10,False,,,
+144811,19575824,Corvallis,Series,90,True,Somewhat poorly drained,2.0,calcareous
+144822,19575144,Flathead,Series,90,True,Well drained,2.0,not used
+144822,19575145,Nonhydric,,10,False,,,
+144825,19575150,Nonhydric,,10,False,,,
+144825,19575151,Flathead,Series,90,True,Well drained,4.0,not used
+144858,19575164,Nonhydric,,25,False,,,
+144858,19575165,Kalispell,Series,75,True,Well drained,26.0,not used
+144860,19574705,Nonhydric,,15,False,,,
+144860,19574706,Kalispell,Series,85,True,Well drained,4.0,not used
+144875,19575174,Made land,Miscellaneous area,100,True,,,
+144886,19575865,Nonhydric,,15,False,,,
+144886,19575866,Mires,Series,85,True,Well drained,5.0,not used
+144887,19574723,Mires,Series,80,True,Well drained,10.0,not used
+144887,19574724,Nonhydric,,20,False,,,
+144888,19575867,Mountainous land,Taxon above family,35,True,Well drained,50.0,not used
+144888,19575868,Rock outcrop,Miscellaneous area,25,True,,,
+144888,19575869,Nonhydric,,15,False,,,
+144888,19575870,Whitefish,Series,25,True,Well drained,50.0,not used
+144889,19575175,Nonhydric,,15,False,,,
+144889,19575176,Winginaw,Series,40,True,Very poorly drained,1.0,euic
+144889,19575177,Muck and peat,Taxon above family,45,True,Very poorly drained,1.0,euic
+144907,19575186,Nonhydric,,10,False,,,
+144907,19575187,Somers,Series,90,True,Moderately well drained,2.0,not used
+144910,19574733,Somers,Series,90,True,Moderately well drained,2.0,not used
+144910,19574734,Nonhydric,,10,False,,,
+144915,19575702,Swims,Series,90,True,Moderately well drained,2.0,not used
+144915,19575703,Nonhydric,,8,False,,,
+144915,19575704,Poorly drained soils,,2,False,,,
+144917,19575708,Swims,Series,90,True,Moderately well drained,2.0,not used
+144917,19575709,Nonhydric,,8,False,,,
+144917,19575710,Poorly drained soils,,2,False,,,
+144925,19575204,Tuffit,Series,50,True,Well drained,3.0,not used
+144925,19575205,Nonhydric,,15,False,,,
+144925,19575206,Somers,Series,35,True,Moderately well drained,3.0,not used
+144954,19575908,Whitefish,Series,80,True,Well drained,33.0,not used
+144954,19575909,Nonhydric,,20,False,,,
+144960,19574765,Nonhydric,,15,False,,,
+144960,19574766,Yeoman,Series,85,True,Well drained,10.0,not used
+616104,19578355,Water,Miscellaneous area,100,True,,,
+1716037,19580102,Nonhydric,,15,False,,,
+1716037,19580103,Blanchard,Series,85,True,Excessively drained,2.0,not used
+1716039,19578668,Yeoman,Series,80,True,Well drained,21.0,not used
+1716039,19578669,Nonhydric,,20,False,,,
+1716040,19580291,Blanchard,Series,80,True,Excessively drained,5.0,not used
+1716040,19580292,Nonhydric,,20,False,,,
+1716041,19580293,Nonhydric,,15,False,,,
+1716041,19580294,Blanchard,Series,85,True,Excessively drained,14.0,not used
+1716043,19578670,Somewhat poorly drained soils,,5,False,,,
+1716043,19578671,Banks,Series,50,True,Excessively drained,2.0,not used
+1716043,19578672,Chamokane,Series,45,True,Moderately well drained,2.0,not used
+1716046,19580106,Nonhydric,,15,False,,,
+1716046,19580107,Mires,Series,85,True,Well drained,5.0,not used
+1716048,19581701,Mires,Series,80,True,Well drained,21.0,not used
+1716048,19581702,Nonhydric,,20,False,,,
+1716049,19581703,Nonhydric,,9,False,,,
+1716049,19581704,Poorly drained soils,,1,False,,,
+1716049,19581705,Waits,Series,50,True,Well drained,26.0,not used
+1716049,19581706,Krause,Series,40,True,Excessively drained,26.0,not used
+2409885,19583238,Foyslake,Series,5,False,Well drained,4.0,not used
+2409885,19583239,Idahocreek,Series,10,False,Poorly drained,2.0,calcareous
+2409885,19583240,Kila,Series,85,True,Moderately well drained,2.0,not used
+2409892,19581519,Rock outcrop,Miscellaneous area,25,True,,,
+2409892,19581520,Repp,Series,50,True,Well drained,55.0,not used
+2409892,19581521,Kingspoint,Series,25,True,Well drained,50.0,not used
+630921,19582814,Water,Miscellaneous area,100,True,,,
+1452497,19581495,Repp,Series,5,False,Well drained,40.0,not used
+1452497,19581496,Rock outcrop,Miscellaneous area,5,False,,,
+1452497,19581497,McMannamy,Series,2,False,Well drained,40.0,not used
+1452497,19581498,Wimper,Series,3,False,Well drained,40.0,not used
+1452497,19581499,Kingspoint,Series,80,True,Well drained,40.0,not used
+1452497,19581500,Sharrott,Series,5,False,Well drained,40.0,not used
+1452498,19581511,Wimper,Series,1,False,Well drained,20.0,not used
+1452498,19581512,Kingspoint,Series,85,True,Well drained,23.0,not used
+1452498,19581513,McMannamy,Series,12,False,Well drained,20.0,not used
+1452498,19581514,Sharrott,Series,1,False,Well drained,12.0,not used
+1452498,19581515,Rock outcrop,Miscellaneous area,1,False,,,
+1452500,19581522,Kingspoint,Series,25,True,Well drained,50.0,not used
+1452500,19581523,Rock outcrop,Miscellaneous area,25,True,,,
+1452500,19581524,Repp,Series,50,True,Well drained,55.0,not used
+1483892,19583241,Kila,Series,85,True,Moderately well drained,2.0,not used
+1483892,19583242,Idahocreek,Series,10,False,Poorly drained,2.0,calcareous
+1483892,19583243,Foyslake,Series,5,False,Well drained,4.0,not used
+1483893,19583119,Kila,Series,5,False,Moderately well drained,2.0,not used
+1483893,19583120,Idahocreek,Series,90,True,Poorly drained,2.0,calcareous
+1483893,19583121,Half Moon,Series,5,False,Well drained,2.0,not used
+1590215,19579476,Idahocreek,Series,5,False,Poorly drained,2.0,calcareous
+1590215,19579477,Kila,Series,15,True,Moderately well drained,2.0,not used
+1590215,19579478,Foyslake,Series,30,True,Well drained,10.0,not used
+1590215,19579479,Ashleylake,Series,50,True,Well drained,10.0,
+1604055,19579568,McMannamy,Series,5,False,Well drained,12.0,not used
+1604055,19579569,Kingspoint,Series,95,True,Well drained,12.0,not used
+1604056,19580996,Kingspoint,Series,60,True,Well drained,35.0,not used
+1604056,19580997,Rock outcrop,Miscellaneous area,15,True,,,
+1604056,19580998,McMannamy,Series,5,False,Well drained,35.0,not used
+1604056,19580999,Repp,Series,5,False,Well drained,50.0,not used
+1604056,19581000,Sharrott,Series,15,True,Well drained,30.0,not used
+1604058,19580984,Kingspoint,Series,90,True,Well drained,5.0,not used
+1604058,19580985,Kingspoint,Series,10,False,Well drained,7.0,not used
+1608946,19582834,Blackcreek,Series,15,True,Poorly drained,2.0,calcareous
+1608946,19582835,Kila,Series,5,False,Moderately well drained,2.0,not used
+1608946,19582836,Foyslake,Series,25,True,Well drained,8.0,not used
+1608946,19582837,Trumancreek,Series,45,True,Poorly drained,3.0,nonacid
+1608946,19582838,Idahocreek,Series,10,False,Poorly drained,2.0,calcareous
+1716062,19583937,Rock outcrop,Miscellaneous area,5,False,,,
+1716062,19583938,McMannamy,Series,35,True,Well drained,20.0,not used
+1716062,19583939,Kingspoint,Series,55,True,Well drained,23.0,not used
+1716062,19583940,Sharrott,Series,5,False,Well drained,15.0,not used
+1716063,19583941,Repp,Series,5,False,Well drained,25.0,not used
+1716063,19583942,Rock outcrop,Miscellaneous area,15,True,,,
+1716063,19583943,McMannamy,Series,5,False,Well drained,20.0,not used
+1716063,19583944,Kingspoint,Series,70,True,Well drained,20.0,not used
+1716063,19583945,Sharrott,Series,5,False,Well drained,12.0,not used
+1716064,19583281,Wimper,Series,1,False,Well drained,20.0,not used
+1716064,19583282,Sharrott,Series,1,False,Well drained,12.0,not used
+1716064,19583283,Rock outcrop,Miscellaneous area,1,False,,,
+1716064,19583284,McMannamy,Series,12,False,Well drained,20.0,not used
+1716064,19583285,Kingspoint,Series,85,True,Well drained,23.0,not used
+1716066,19584249,Blackcreek,Series,2,False,Poorly drained,2.0,calcareous
+1716066,19584250,Foyslake,Series,85,True,Well drained,20.0,not used
+1716066,19584251,Kila,Series,3,False,Moderately well drained,2.0,not used
+1716066,19584252,McMannamy,Series,10,False,Well drained,20.0,not used
+1882891,19584149,Repp,Series,10,False,Well drained,30.0,not used
+1882891,19584150,Kingspoint,Series,10,False,Well drained,30.0,not used
+1882891,19584151,Wimper,Series,25,True,Well drained,30.0,not used
+1882891,19584152,Castner,Series,35,True,Well drained,30.0,not used
+1882891,19584153,Rock outcrop,Miscellaneous area,20,True,,,
+144979,19594769,Eaglewing,Series,7,False,Well drained,5.0,not used
+144979,19594770,Mollman,Series,6,False,Well drained,2.0,not used
+144979,19594771,Borohemists,Series,2,False,Very poorly drained,1.0,not used
+144979,19594772,Aeric Haplaquepts,Taxon above family,85,True,Poorly drained,2.0,
+144983,19594861,Selon,Series,10,False,Well drained,1.0,not used
+144983,19594862,McCollum,Series,90,True,Well drained,1.0,not used
+144984,19594555,Sacheen,Series,5,False,Somewhat excessively drained,4.0,not used
+144984,19594556,McCollum,Series,85,True,Well drained,3.0,not used
+144984,19594557,Gird,Series,10,False,Well drained,3.0,not used
+144985,19594863,McCollum,Series,90,True,Well drained,6.0,not used
+144985,19594864,Gird,Series,10,False,Well drained,6.0,not used
+144990,19594865,Kerl,Series,3,False,Well drained,3.0,not used
+144990,19594866,Ninepipe,Series,3,False,Moderately well drained,1.0,not used
+144990,19594867,Connah,Series,4,False,Well drained,1.0,not used
+144990,19594868,Somewhat poorly drained soils,Series,2,False,Somewhat poorly drained,2.0,not used
+144990,19594869,McDonald,Series,85,True,Well drained,1.0,not used
+144990,19594870,McDonald,Series,3,False,Well drained,1.0,not used
+144996,19598005,Mitten,Series,85,True,Somewhat excessively drained,45.0,not used
+144996,19598006,Rubble land,Miscellaneous area,5,False,,,
+144996,19598007,Winkler,Series,5,False,Somewhat excessively drained,45.0,not used
+144996,19598008,Rock outcrop,Miscellaneous area,3,False,,,
+144996,19598009,Finleypoint,Series,2,False,Well drained,45.0,not used
+145000,19594877,Eaglewing,Series,10,False,Well drained,12.0,not used
+145000,19594878,Repp,Series,5,False,Well drained,45.0,not used
+145000,19594879,Mollman,Series,85,True,Well drained,10.0,not used
+145003,19594880,Mollman,Series,85,True,Well drained,45.0,not used
+145003,19594881,Kingspoint,Series,5,False,Well drained,45.0,not used
+145003,19594882,Repp,Series,10,False,Well drained,45.0,not used
+145005,19594573,Niarada,Series,5,False,Well drained,3.0,not used
+145005,19594574,Jocko,Series,5,False,Somewhat excessively drained,2.0,not used
+145005,19594575,Kerl,Series,5,False,Well drained,3.0,not used
+145005,19594576,Niarada,Series,85,True,Well drained,3.0,not used
+145007,19598623,Kerl,Series,5,False,Well drained,6.0,not used
+145007,19598624,Niarada,Series,5,False,Well drained,6.0,not used
+145007,19598625,Jocko,Series,5,False,Somewhat excessively drained,10.0,not used
+145007,19598626,Niarada,Series,85,True,Well drained,6.0,not used
+145008,19598627,Niarada,Series,5,False,Well drained,12.0,not used
+145008,19598628,Niarada,Series,85,True,Well drained,12.0,not used
+145008,19598629,McCollum,Series,5,False,Well drained,6.0,not used
+145008,19598630,Jocko,Series,5,False,Somewhat excessively drained,10.0,not used
+145010,19598636,Flott,Series,5,False,Well drained,45.0,not used
+145010,19598637,Walstead,Series,3,False,Well drained,10.0,not used
+145010,19598638,Hogsby,Series,5,False,Well drained,45.0,not used
+145010,19598639,Rock outcrop,Miscellaneous area,2,False,,,
+145010,19598640,Niarada,Series,85,True,Well drained,45.0,not used
+145011,19594577,Kerl,Series,40,True,Well drained,12.0,not used
+145011,19594578,Polson,Series,3,False,Well drained,6.0,not used
+145011,19594579,Niarada,Series,3,False,Well drained,12.0,not used
+145011,19594580,Ninepipe,Series,4,False,Moderately well drained,1.0,not used
+145011,19594581,Niarada,Series,50,True,Well drained,12.0,not used
+145012,19594883,Belton,Series,10,False,Well drained,1.0,not used
+145012,19594884,Ninepipe,Series,85,True,Moderately well drained,1.0,not used
+145012,19594885,Bohnly,Series,5,False,Poorly drained,1.0,not used
+145015,19598020,Areas supporting vegetation,Series,10,False,Excessively drained,1.0,not used
+145015,19598021,Pits,Miscellaneous area,90,True,,,
+145016,19597916,Niarada,Series,10,False,Well drained,45.0,not used
+145016,19597917,Bigarm,Series,55,True,Somewhat excessively drained,45.0,not used
+145016,19597918,Hogsby,Series,20,True,Well drained,45.0,not used
+145016,19597919,Rock outcrop,Miscellaneous area,15,True,,,
+145017,19598022,Polson,Series,85,True,Well drained,1.0,not used
+145017,19598023,Truscreek,Series,5,False,Well drained,1.0,not used
+145017,19598024,Gird,Series,5,False,Well drained,1.0,not used
+145017,19598025,Belton,Series,5,False,Well drained,1.0,not used
+145019,19598026,Truscreek,Series,5,False,Well drained,3.0,not used
+145019,19598027,Gird,Series,5,False,Well drained,3.0,not used
+145019,19598028,Polson,Series,85,True,Well drained,3.0,not used
+145019,19598029,Slick spots,Miscellaneous area,5,False,,,
+145020,19598030,Vincom,Series,15,True,Well drained,6.0,calcareous
+145020,19598031,Polson,Series,70,True,Well drained,6.0,not used
+145020,19598032,Gird,Series,5,False,Well drained,6.0,not used
+145020,19598033,Ninepipe,Series,5,False,Moderately well drained,1.0,not used
+145020,19598034,Truscreek,Series,5,False,Well drained,6.0,not used
+145022,19594586,Water,Miscellaneous area,3,False,,,
+145022,19594587,Post,Series,5,False,Well drained,3.0,not used
+145022,19594588,Somewhat poorly drained soils,Series,2,False,Somewhat poorly drained,1.0,not used
+145022,19594589,Ronan,Series,5,False,Well drained,3.0,not used
+145022,19594590,Post,Series,85,True,Well drained,3.0,not used
+145028,19598648,Kingspoint,Series,5,False,Well drained,45.0,not used
+145028,19598649,Rock outcrop,Miscellaneous area,5,False,,,
+145028,19598650,shallow to bedrock,,5,False,,,
+145028,19598651,Repp,Series,85,True,Well drained,45.0,not used
+145030,19598652,Repp,Series,75,True,Well drained,45.0,not used
+145030,19598653,shallow to bedrock,,5,False,,,
+145030,19598654,Kingspoint,Series,5,False,Well drained,45.0,not used
+145030,19598655,Rock outcrop,Miscellaneous area,15,True,,,
+145048,19603045,Finleypoint,Series,5,False,Well drained,45.0,not used
+145048,19603046,Bigarm,Series,5,False,Somewhat excessively drained,70.0,not used
+145048,19603047,Rubble land,Miscellaneous area,5,False,,,
+145048,19603048,Hogsby,Series,25,True,Well drained,45.0,not used
+145048,19603049,Bigarm,Series,40,True,Somewhat excessively drained,45.0,not used
+145048,19603050,Rock outcrop,Miscellaneous area,20,True,,,
+145051,19595286,Mollman,Series,10,False,Well drained,10.0,not used
+145051,19595287,Rumblecreek,Series,90,True,Well drained,12.0,not used
+145053,19595288,Rumblecreek,Series,90,True,Well drained,45.0,not used
+145053,19595289,Courville,Series,10,False,Well drained,45.0,not used
+145056,19599353,Sacheen,Series,90,True,Somewhat excessively drained,4.0,not used
+145056,19599354,McCollum,Series,10,False,Well drained,6.0,not used
+145057,19599355,McCollum,Series,10,False,Well drained,1.0,not used
+145057,19599356,Sacheen,Series,5,False,Somewhat excessively drained,2.0,not used
+145057,19599357,Selon,Series,85,True,Well drained,1.0,not used
+145058,19599358,Selon,Series,85,True,Well drained,3.0,not used
+145058,19599359,McCollum,Series,10,False,Well drained,3.0,not used
+145058,19599360,Sacheen,Series,5,False,Somewhat excessively drained,4.0,not used
+145065,19598051,Rock outcrop,Miscellaneous area,5,False,,,
+145065,19598052,Courville,Series,5,False,Well drained,45.0,not used
+145065,19598053,Mitten,Series,5,False,Somewhat excessively drained,45.0,not used
+145065,19598054,Tevis,Series,85,True,Somewhat excessively drained,45.0,not used
+145068,19599004,Truscreek,Series,85,True,Well drained,1.0,not used
+145068,19599005,Gird,Series,5,False,Well drained,1.0,not used
+145068,19599006,Polson,Series,5,False,Well drained,1.0,not used
+145068,19599007,Belton,Series,5,False,Well drained,1.0,not used
+145069,19599008,Truscreek,Series,60,True,Well drained,1.0,not used
+145069,19599009,Gird,Series,5,False,Well drained,1.0,not used
+145069,19599010,Belton,Series,5,False,Well drained,1.0,not used
+145069,19599011,Polson,Series,30,True,Well drained,1.0,not used
+145070,19595297,Truscreek,Series,60,True,Well drained,3.0,not used
+145070,19595298,Belton,Series,10,False,Well drained,3.0,not used
+145070,19595299,Gird,Series,5,False,Well drained,3.0,not used
+145070,19595300,Polson,Series,25,True,Well drained,3.0,not used
+145072,19595301,Bolack,Series,5,False,Poorly drained,1.0,not used
+145072,19595302,Whitearth,Series,5,False,Well drained,2.0,not used
+145072,19595303,Bohnly,Series,5,False,Poorly drained,1.0,not used
+145072,19595304,Typic Haplaquepts,Taxon above family,85,True,Very poorly drained,1.0,
+145073,19594784,Colake,Series,8,False,Poorly drained,1.0,not used
+145073,19594785,Bohnly,Series,90,True,Poorly drained,1.0,not used
+145073,19594786,Borohemists and similar soils,Series,2,False,Very poorly drained,1.0,not used
+145074,19594924,Vincom,Series,2,False,Well drained,38.0,calcareous
+145074,19594925,Badland,Miscellaneous area,2,False,,,
+145074,19594926,Vincom,Series,85,True,Well drained,38.0,calcareous
+145074,19594927,Truscreek,Series,3,False,Well drained,6.0,not used
+145074,19594928,Polson,Series,3,False,Well drained,6.0,not used
+145074,19594929,Irvine,Series,2,False,Well drained,38.0,calcareous
+145074,19594930,Lonepine,Series,3,False,Well drained,12.0,not used
+145076,19599361,Vincom,Series,60,True,Well drained,12.0,calcareous
+145076,19599362,Lonepine,Series,30,True,Well drained,12.0,not used
+145076,19599363,Vincom,Series,2,False,Well drained,12.0,calcareous
+145076,19599364,Truscreek,Series,2,False,Well drained,6.0,not used
+145076,19599365,Gird,Series,2,False,Well drained,12.0,not used
+145076,19599366,Irvine,Series,2,False,Well drained,12.0,calcareous
+145076,19599367,Ninepipe,Series,2,False,Moderately well drained,1.0,not used
+145080,19594931,Flott,Series,5,False,Well drained,5.0,not used
+145080,19594932,McDonald,Series,5,False,Well drained,3.0,not used
+145080,19594933,Walstead,Series,85,True,Well drained,3.0,not used
+145080,19594934,Finleypoint,Series,5,False,Well drained,3.0,not used
+145082,19595305,Walstead,Series,85,True,Well drained,10.0,not used
+145082,19595306,Flott,Series,5,False,Well drained,12.0,not used
+145082,19595307,McDonald,Series,5,False,Well drained,6.0,not used
+145082,19595308,Finleypoint,Series,5,False,Well drained,10.0,not used
+145087,19594467,Bolack,Series,85,True,Poorly drained,1.0,not used
+145087,19594468,Borohemists and similar soils,Series,2,False,Very poorly drained,1.0,not used
+145087,19594469,Very gravelly subsoil layers,,5,False,,,
+145087,19594470,Very stony surface layers,,5,False,,,
+145087,19594471,"Sandy, wet soils",,1,False,,,
+145087,19594472,Bohnly,Series,2,False,Poorly drained,1.0,not used
+145088,19599016,Wildgen,Series,85,True,Well drained,45.0,not used
+145088,19599017,Courville,Series,4,False,Well drained,45.0,not used
+145088,19599018,Winkler,Series,3,False,Somewhat excessively drained,45.0,not used
+145088,19599019,Sharrott,Series,4,False,Well drained,45.0,not used
+145088,19599020,Finleypoint,Series,4,False,Well drained,45.0,not used
+145094,19599025,Winfall,Series,85,True,Well drained,10.0,not used
+145094,19599026,Poorly drained soils,Series,2,False,Poorly drained,1.0,nonacid
+145094,19599027,Wildgen,Series,6,False,Well drained,10.0,not used
+145094,19599028,Courville,Series,7,False,Well drained,10.0,not used
+145097,19594941,Tevis,Series,5,False,Somewhat excessively drained,45.0,not used
+145097,19594942,Wildgen,Series,5,False,Well drained,45.0,not used
+145097,19594943,Courville,Series,5,False,Well drained,45.0,not used
+145097,19594944,Winfall,Series,85,True,Well drained,45.0,not used
+145099,19595316,Winkler,Series,65,True,Somewhat excessively drained,45.0,not used
+145099,19595317,Tevis,Series,2,False,Somewhat excessively drained,45.0,not used
+145099,19595318,Rubble land,Miscellaneous area,2,False,,,
+145099,19595319,Finleypoint,Series,3,False,Well drained,45.0,not used
+145099,19595320,Rock outcrop,Miscellaneous area,25,True,,,
+145099,19595321,Sharrott,Series,3,False,Well drained,45.0,not used
+145100,19594945,Winkler,Series,85,True,Somewhat excessively drained,45.0,not used
+145100,19594946,Finleypoint,Series,5,False,Well drained,45.0,not used
+145100,19594947,Rock outcrop,Miscellaneous area,3,False,,,
+145100,19594948,Sharrott,Series,4,False,Well drained,45.0,not used
+145100,19594949,Wildgen,Series,3,False,Well drained,45.0,not used
+145102,19599387,Xerofluvents,Taxon above family,90,True,,1.0,
+145102,19599388,Poorly drained soils,Series,10,False,Poorly drained,1.0,not used
+145105,19594787,Somewhat poorly drained soils,Series,10,False,Somewhat poorly drained,2.0,not used
+145105,19594788,Borohemists,Taxon above family,90,True,Very poorly drained,1.0,
+145108,19599394,Yellowbay,Series,10,False,Excessively drained,10.0,not used
+145108,19599395,Yellowbay,Series,85,True,Excessively drained,10.0,not used
+145108,19599396,Gravelly loamy sand subsoil,,5,False,,,
+145115,19598513,Bigarm,Series,5,False,Somewhat excessively drained,12.0,not used
+145115,19598514,Niarada,Series,5,False,Well drained,12.0,not used
+145115,19598515,Minesinger,Series,35,True,Well drained,12.0,not used
+145115,19598516,Bowlake,Series,50,True,Well drained,12.0,not used
+145115,19598517,Kerl,Series,5,False,Well drained,12.0,not used
+145117,19598518,Somewhat poorly drained soils,Series,7,False,Somewhat poorly drained,1.0,not used
+145117,19598519,Colake,Series,85,True,Poorly drained,1.0,not used
+145117,19598520,Bohnly,Series,8,False,Poorly drained,1.0,not used
+145118,19598521,Colake,Series,85,True,Somewhat poorly drained,1.0,not used
+145118,19598522,McCollum,Series,5,False,Well drained,1.0,not used
+145118,19598523,Jocko,Series,5,False,Somewhat excessively drained,2.0,not used
+145118,19598524,Colake,Series,5,False,Poorly drained,1.0,not used
+145124,19594473,Rumblecreek,Series,5,False,Well drained,5.0,not used
+145124,19594474,"Areas of short, steep slopes",,2,False,,,
+145124,19594475,Water,Miscellaneous area,1,False,,,
+145124,19594476,Poorly drained soils,Series,2,False,Poorly drained,1.0,nonacid
+145124,19594477,McDonald,Series,5,False,Well drained,6.0,not used
+145124,19594478,Connah,Series,85,True,Well drained,6.0,not used
+145125,19594789,Poorly drained soils,Series,2,False,Poorly drained,1.0,nonacid
+145125,19594790,Rumblecreek,Series,5,False,Well drained,5.0,not used
+145125,19594791,Water,Miscellaneous area,3,False,,,
+145125,19594792,McDonald,Series,5,False,Well drained,1.0,not used
+145125,19594793,Connah,Series,85,True,Well drained,1.0,not used
+145127,19594794,Courville,Series,90,True,Well drained,10.0,not used
+145127,19594795,Winfall,Series,5,False,Well drained,10.0,not used
+145127,19594796,Mitten,Series,5,False,Somewhat excessively drained,19.0,not used
+145133,19597928,Courville,Series,85,True,Well drained,45.0,not used
+145133,19597929,Wildgen,Series,8,False,Well drained,45.0,not used
+145133,19597930,Winfall,Series,7,False,Well drained,45.0,not used
+145134,19597931,Wildgen,Series,10,False,Well drained,10.0,not used
+145134,19597932,Courville,Series,90,True,Well drained,10.0,not used
+145136,19594797,Wildgen,Series,10,False,Well drained,45.0,not used
+145136,19594798,Courville,Series,90,True,Well drained,45.0,not used
+145183,19594801,Gird,Series,5,False,Well drained,1.0,not used
+145183,19594802,Dubay,Series,5,False,Well drained,2.0,not used
+145183,19594803,Dubay,Series,90,True,Well drained,1.0,not used
+145195,19594497,Gird,Series,5,False,Well drained,3.0,not used
+145195,19594498,Selon,Series,5,False,Well drained,3.0,not used
+145195,19594499,Dubay,Series,90,True,Well drained,4.0,not used
+145208,19597938,Eaglewing,Series,85,True,Well drained,5.0,not used
+145208,19597939,Kingspoint,Series,8,False,Well drained,10.0,not used
+145208,19597940,Dayton area-sodic soils,Series,1,False,Well drained,6.0,not used
+145208,19597941,Poorly drained soils,Series,3,False,Poorly drained,1.0,nonacid
+145208,19597942,Somewhat poorly drained soils,Series,3,False,Somewhat poorly drained,2.0,not used
+145215,19597943,Slick spots,Miscellaneous area,30,True,,1.0,
+145215,19597944,Esteslake,Series,55,True,Well drained,2.0,not used
+145215,19597945,Round Butte,Series,12,False,Well drained,3.0,not used
+145215,19597946,Badland,Miscellaneous area,3,False,,,
+145223,19598495,Belton,Series,85,True,Well drained,1.0,not used
+145223,19598496,Polson,Series,7,False,Well drained,1.0,not used
+145223,19598497,Poorly drained soils,Series,1,False,Poorly drained,1.0,not used
+145223,19598498,Gird,Series,7,False,Well drained,1.0,not used
+145244,19594812,Finleypoint,Series,85,True,Well drained,45.0,not used
+145244,19594813,Rock outcrop,Miscellaneous area,1,False,,,
+145244,19594814,Bigarm,Series,5,False,Somewhat excessively drained,45.0,not used
+145244,19594815,Hogsby,Series,2,False,Well drained,45.0,not used
+145244,19594816,Finleypoint,Series,5,False,Well drained,45.0,not used
+145244,19594817,Wildgen,Series,2,False,Well drained,45.0,not used
+145246,19598547,Finleypoint,Series,85,True,Well drained,45.0,not used
+145246,19598548,Bigarm,Series,5,False,Somewhat excessively drained,45.0,not used
+145246,19598549,Wildgen,Series,5,False,Well drained,45.0,not used
+145246,19598550,Winkler,Series,5,False,Somewhat excessively drained,45.0,not used
+145249,19598557,Flott,Series,85,True,Well drained,5.0,not used
+145249,19598558,Kingspoint,Series,5,False,Well drained,10.0,not used
+145249,19598559,Wildgen,Series,5,False,Well drained,5.0,not used
+145249,19598560,Finleypoint,Series,5,False,Well drained,5.0,not used
+145250,19594818,Finleypoint,Series,5,False,Well drained,12.0,not used
+145250,19594819,Kingspoint,Series,5,False,Well drained,10.0,not used
+145250,19594820,Wildgen,Series,5,False,Well drained,10.0,not used
+145250,19594821,Flott,Series,85,True,Well drained,12.0,not used
+145252,19598499,Kerl,Series,5,False,Well drained,12.0,not used
+145252,19598500,Belton,Series,85,True,Well drained,12.0,not used
+145252,19598501,Post,Series,5,False,Well drained,12.0,not used
+145252,19598502,Round Butte,Series,5,False,Well drained,10.0,not used
+145254,19594513,Kingspoint,Series,8,False,Well drained,45.0,not used
+145254,19594514,Rock outcrop,Miscellaneous area,2,False,,,
+145254,19594515,Flott,Series,90,True,Well drained,45.0,not used
+145264,19597957,McCollum,Series,5,False,Well drained,1.0,not used
+145264,19597958,Gird,Series,85,True,Well drained,1.0,not used
+145264,19597959,Polson,Series,5,False,Well drained,1.0,not used
+145264,19597960,Ninepipe,Series,3,False,Moderately well drained,1.0,not used
+145264,19597961,Dubay,Series,2,False,Well drained,1.0,not used
+145269,19597962,Ninepipe,Series,3,False,Moderately well drained,1.0,not used
+145269,19597963,McCollum,Series,5,False,Well drained,3.0,not used
+145269,19597964,Dubay,Series,2,False,Well drained,4.0,not used
+145269,19597965,Polson,Series,5,False,Well drained,3.0,not used
+145269,19597966,Gird,Series,85,True,Well drained,3.0,not used
+145274,19597967,Indurated lime below 30 inches,,5,False,,,
+145274,19597968,Dryfork,Series,40,True,Moderately well drained,1.0,not used
+145274,19597969,Slickspots,Miscellaneous area,5,False,,,
+145274,19597970,Gird,Series,45,True,Moderately well drained,1.0,not used
+145274,19597971,Colake,Series,5,False,Poorly drained,1.0,not used
+145278,19594825,Selow,Series,3,False,Well drained,10.0,not used
+145278,19594826,Kerrdam,Series,2,False,Well drained,11.0,not used
+145278,19594827,Dryfork,Series,2,False,Well drained,10.0,not used
+145278,19594828,Truscreek,Series,3,False,Well drained,6.0,not used
+145278,19594829,Gird,Series,50,True,Well drained,12.0,not used
+145278,19594830,Vincom,Series,40,True,Well drained,12.0,calcareous
+145284,19594831,Somewhat poorly drained soils,Series,3,False,Somewhat poorly drained,2.0,not used
+145284,19594832,Courville,Series,5,False,Well drained,5.0,not used
+145284,19594833,Poorly drained soils,Series,2,False,Poorly drained,1.0,nonacid
+145284,19594834,Rumblecreek,Series,5,False,Well drained,5.0,not used
+145284,19594835,Half Moon,Series,85,True,Well drained,3.0,not used
+145295,19598565,Finleypoint,Series,25,True,Well drained,45.0,not used
+145295,19598566,Hogsby,Series,60,True,Well drained,45.0,not used
+145295,19598567,Repp,Series,4,False,Well drained,45.0,not used
+145295,19598568,Wildgen,Series,4,False,Well drained,45.0,not used
+145295,19598569,Rock outcrop,Miscellaneous area,3,False,,,
+145295,19598570,Kingspoint,Series,4,False,Well drained,45.0,not used
+145305,19598571,Bigarm,Series,5,False,Somewhat excessively drained,23.0,not used
+145305,19598572,Finleypoint,Series,5,False,Well drained,23.0,not used
+145305,19598573,Hogsby,Series,60,True,Well drained,30.0,not used
+145305,19598574,Rock outcrop,Miscellaneous area,25,True,,,
+145305,19598575,Rubble land,Miscellaneous area,5,False,,,
+145326,19594775,Ninepipe,Series,5,False,Moderately well drained,1.0,not used
+145326,19594776,Round Butte,Series,5,False,Well drained,3.0,not used
+145326,19594777,Polson,Series,5,False,Well drained,3.0,not used
+145326,19594778,Kerl,Series,35,True,Well drained,3.0,not used
+145326,19594779,Belton,Series,50,True,Well drained,3.0,not used
+145328,19597982,Walstead,Series,5,False,Well drained,3.0,not used
+145328,19597983,Jocko,Series,85,True,Somewhat excessively drained,2.0,not used
+145328,19597984,Jocko,Series,5,False,Somewhat excessively drained,2.0,not used
+145328,19597985,Lamoose,Series,5,False,Poorly drained,1.0,calcareous
+145329,19597986,Kerl,Series,6,False,Well drained,12.0,not used
+145329,19597987,Jocko,Series,85,True,Somewhat excessively drained,10.0,not used
+145329,19597988,Jocko,Series,3,False,Somewhat excessively drained,10.0,not used
+145329,19597989,McCollum,Series,6,False,Well drained,6.0,not used
+145340,19594532,Gird,Series,4,False,Well drained,3.0,not used
+145340,19594533,Belton,Series,4,False,Well drained,3.0,not used
+145340,19594534,Polson,Series,4,False,Well drained,3.0,not used
+145340,19594535,Niarada,Series,3,False,Well drained,3.0,not used
+145340,19594536,Kerl,Series,85,True,Well drained,3.0,not used
+145343,19594851,Gird,Series,4,False,Well drained,6.0,not used
+145343,19594852,Polson,Series,4,False,Well drained,6.0,not used
+145343,19594853,Niarada,Series,3,False,Well drained,6.0,not used
+145343,19594854,Belton,Series,4,False,Well drained,6.0,not used
+145343,19594855,Kerl,Series,85,True,Well drained,6.0,not used
+145364,19594454,Kerl,Series,40,True,Well drained,6.0,not used
+145364,19594455,Belton,Series,45,True,Well drained,6.0,not used
+145364,19594456,Ninepipe,Series,5,False,Moderately well drained,1.0,not used
+145364,19594457,Polson,Series,5,False,Well drained,6.0,not used
+145364,19594458,Niarada,Series,2,False,Well drained,6.0,not used
+145364,19594459,Round Butte,Series,3,False,Well drained,6.0,not used
+145365,19598597,McDonald,Series,4,False,Well drained,6.0,not used
+145365,19598598,Eaglewing,Series,4,False,Well drained,12.0,not used
+145365,19598599,Poorly drained soils,Series,2,False,Poorly drained,1.0,nonacid
+145365,19598600,Somewhat poorly drained soils,Series,2,False,Somewhat poorly drained,2.0,not used
+145365,19598601,Kingspoint,Series,3,False,Well drained,10.0,not used
+145365,19598602,Kingspoint,Series,85,True,Well drained,10.0,not used
+145371,19594856,Repp,Series,7,False,Well drained,45.0,not used
+145371,19594857,Rock outcrop,Miscellaneous area,8,False,,,
+145371,19594858,Kingspoint,Series,85,True,Well drained,45.0,not used
+145372,19594544,Areas that frequently flood,,5,False,,,
+145372,19594545,Jocko,Series,5,False,Somewhat excessively drained,2.0,not used
+145372,19594546,Lamoose,Series,85,True,Poorly drained,1.0,calcareous
+145372,19594547,Areas that rarely flood,,5,False,,,
+145385,19595325,Water,Miscellaneous area,100,True,,,
+1715933,19604642,Rock outcrop,Miscellaneous area,3,False,,,
+1715933,19604643,Hogsby,Series,5,False,Well drained,30.0,not used
+1715933,19604644,Bigarm,Series,85,True,Somewhat excessively drained,23.0,not used
+1715933,19604645,Rubble land,Miscellaneous area,2,False,,,
+1715934,19600826,Courville,Series,85,True,Well drained,23.0,not used
+1715934,19600827,Wildgen,Series,8,False,Well drained,23.0,not used
+1715934,19600828,Winfall,Series,7,False,Well drained,23.0,not used
+1715935,19601250,Eaglewing,Series,1,False,Well drained,12.0,not used
+1715935,19601251,Eaglewing,Series,85,True,Well drained,12.0,not used
+1715935,19601252,Somewhat poorly drained soils,Series,3,False,Somewhat poorly drained,2.0,not used
+1715935,19601253,Kingspoint,Series,8,False,Well drained,10.0,not used
+1715935,19601254,Poorly drained soils,Series,3,False,Poorly drained,1.0,nonacid
+1715937,19600829,Kingspoint,Series,12,False,Well drained,23.0,not used
+1715937,19600830,Eaglewing,Series,85,True,Well drained,23.0,not used
+1715937,19600831,Eaglewing,Series,3,False,Well drained,23.0,not used
+1715938,19601255,Somewhat poorly drained soils,Series,2,False,Somewhat poorly drained,2.0,not used
+1715938,19601256,Wildgen,Series,5,False,Well drained,5.0,not used
+1715938,19601257,Poorly drained soils,Series,3,False,Poorly drained,1.0,nonacid
+1715938,19601258,Finleypoint,Series,5,False,Well drained,10.0,not used
+1715938,19601259,Finleypoint,Series,85,True,Well drained,5.0,not used
+1715939,19603099,Finleypoint,Series,90,True,Well drained,12.0,not used
+1715939,19603100,Finleypoint,Series,5,False,Well drained,12.0,not used
+1715939,19603101,Wildgen,Series,5,False,Well drained,10.0,not used
+1715943,19604659,Finleypoint,Series,5,False,Well drained,23.0,not used
+1715943,19604660,Wildgen,Series,5,False,Well drained,23.0,not used
+1715943,19604661,Bigarm,Series,5,False,Somewhat excessively drained,23.0,not used
+1715943,19604662,Finleypoint,Series,85,True,Well drained,23.0,not used
+1715944,19603102,Wildgen,Series,5,False,Well drained,23.0,not used
+1715944,19603103,Bigarm,Series,10,False,Somewhat excessively drained,23.0,not used
+1715944,19603104,Finleypoint,Series,85,True,Well drained,23.0,not used
+1715984,19601260,Flott,Series,85,True,Well drained,23.0,not used
+1715984,19601261,Kingspoint,Series,5,False,Well drained,23.0,not used
+1715984,19601262,Wildgen,Series,5,False,Well drained,23.0,not used
+1715984,19601263,Finleypoint,Series,5,False,Well drained,23.0,not used
+1715985,19600832,Courville,Series,35,True,Well drained,10.0,not used
+1715985,19600833,Half Moon,Series,50,True,Well drained,10.0,not used
+1715985,19600834,Rumblecreek,Series,13,False,Well drained,12.0,not used
+1715985,19600835,Somewhat poorly drained soils,Series,2,False,Somewhat poorly drained,2.0,not used
+1715989,19601264,Winkler,Series,4,False,Somewhat excessively drained,25.0,not used
+1715989,19601265,McDonald,Series,4,False,Well drained,12.0,not used
+1715989,19601266,Eaglewing,Series,4,False,Well drained,23.0,not used
+1715989,19601267,Kingspoint,Series,85,True,Well drained,23.0,not used
+1715989,19601268,Kingspoint,Series,3,False,Well drained,23.0,not used
+1715990,19604646,Tevis,Series,5,False,Somewhat excessively drained,45.0,not used
+1715990,19604647,Mitten,Series,5,False,Well drained,24.0,not used
+1715990,19604648,Courville,Series,5,False,Well drained,23.0,not used
+1715990,19604649,Mitten,Series,85,True,Somewhat excessively drained,19.0,not used
+1716000,19604650,Mollman,Series,85,True,Well drained,23.0,not used
+1716000,19604651,Trapps,Series,5,False,Well drained,23.0,not used
+1716000,19604652,Yellowbay,Series,5,False,Excessively drained,23.0,not used
+1716000,19604653,Repp,Series,5,False,Well drained,45.0,not used
+1716001,19604654,Niarada,Series,3,False,Well drained,23.0,not used
+1716001,19604655,Jocko,Series,5,False,Somewhat excessively drained,10.0,not used
+1716001,19604656,Rock outcrop,Miscellaneous area,2,False,,,
+1716001,19604657,Hogsby,Series,5,False,Well drained,30.0,not used
+1716001,19604658,Niarada,Series,85,True,Well drained,23.0,not used
+1716002,19600836,Tevis,Series,5,False,Somewhat excessively drained,45.0,not used
+1716002,19600837,Courville,Series,5,False,Well drained,23.0,not used
+1716002,19600838,Rock outcrop,Miscellaneous area,5,False,,,
+1716002,19600839,Rumblecreek,Series,85,True,Well drained,23.0,not used
+1716003,19601269,Flott,Series,4,False,Well drained,23.0,not used
+1716003,19601270,Walstead,Series,75,True,Well drained,23.0,not used
+1716003,19601271,Walstead,Series,5,False,Well drained,30.0,not used
+1716003,19601272,Hogsby,Series,3,False,Well drained,30.0,not used
+1716003,19601273,Niarada,Series,3,False,Well drained,23.0,not used
+1716003,19601274,Rock outcrop,Miscellaneous area,10,True,,,
+1716004,19600840,Wildgen,Series,85,True,Well drained,19.0,not used
+1716004,19600841,Trapps,Series,5,False,Well drained,23.0,not used
+1716004,19600842,Sharrott,Series,5,False,Well drained,24.0,not used
+1716004,19600843,Courville,Series,5,False,Well drained,23.0,not used
+1716005,19603105,Wildgen,Series,50,True,Well drained,23.0,not used
+1716005,19603106,Finleypoint,Series,40,True,Well drained,23.0,not used
+1716005,19603107,Trapps,Series,5,False,Well drained,23.0,not used
+1716005,19603108,Kingspoint,Series,5,False,Well drained,23.0,not used
+1716006,19603109,Wildgen,Series,5,False,Well drained,23.0,not used
+1716006,19603110,Courville,Series,5,False,Well drained,23.0,not used
+1716006,19603111,Winfall,Series,90,True,Well drained,23.0,not used
+1716007,19603112,Yellowbay,Series,10,False,Excessively drained,2.0,not used
+1716007,19603113,Yellowbay,Series,90,True,Excessively drained,2.0,not used
+1716008,19600844,Finleypoint,Series,5,False,Well drained,23.0,not used
+1716008,19600845,Wildgen,Series,5,False,Well drained,10.0,not used
+1716008,19600846,Yellowbay,Series,90,True,Excessively drained,23.0,not used
+2409914,19603518,Wimper,Series,25,True,Well drained,30.0,not used
+2409914,19603519,Castner,Series,35,True,Well drained,30.0,not used
+2409914,19603520,Rock outcrop,Miscellaneous area,20,True,,,
+2409914,19603521,Repp,Series,10,False,Well drained,30.0,not used
+2409914,19603522,Kingspoint,Series,10,False,Well drained,30.0,not used
+2409916,19604675,Repp,Series,50,True,Well drained,55.0,not used
+2409916,19604676,Rock outcrop,Miscellaneous area,25,True,,,
+2409916,19604677,Kingspoint,Series,25,True,Well drained,50.0,not used

@@ -1,0 +1,40 @@
+{
+  "status": "EARLIER MODEL (18 Nov), superseded by the four-factor model; not validated",
+  "study_area": "land within 2,000 ft (609.6 m) of the USGS NHD Flathead Lake shoreline, 30 m grid, EPSG:32611",
+  "order_of_rules": [
+    "not rated if drainage or pH is missing (unless poorly drained)",
+    "exclude poorly and very poorly drained land",
+    "exclude land with climate score < 0.5",
+    "score remaining land = 0.5 x drainage score + 0.5 x pH score"
+  ],
+  "weights_primary_score": {
+    "drainage": 0.5,
+    "pH": 0.5,
+    "climate": "0 (used as a pass/fail gate)"
+  },
+  "normalization": {
+    "pH": {
+      "method": "trapezoid on 0-50 cm pH",
+      "ideal_low": 6.0,
+      "ideal_high": 7.0,
+      "zero_low": 5.0,
+      "zero_high": 8.0,
+      "source": "ideal 6.0-7.0: OSU PNW 642; tolerance: assumption"
+    },
+    "drainage": {
+      "method": "ordinal lookup",
+      "scores": {
+        "Well drained": 1.0,
+        "Moderately well drained": 0.7,
+        "Somewhat excessively drained": 0.7,
+        "Excessively drained": 0.4,
+        "Somewhat poorly drained": 0.2,
+        "Poorly drained": 0.0,
+        "Very poorly drained": 0.0
+      },
+      "source": "well-drained and poorly-drained ends: extension sources; middle values: assumption"
+    },
+    "climate": "orchard envelope, unchanged: 0.5 x tmin score + 0.5 x precipitation score (outputs/suitability/envelope_params.json)"
+  },
+  "equal_soil_weights_note": "No source supports a specific drainage:pH ratio. 50/50 is a neutral assumption, tested in sensitivity runs."
+}

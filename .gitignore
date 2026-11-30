@@ -1,0 +1,31 @@
+# --- OS / editor ---
+.DS_Store
+.vscode/
+__pycache__/
+*.pyc
+*.aux.xml
+
+# --- Personal or duplicate files (not part of the repository) ---
+*.zip
+GEOG392_Progress_Report.pdf
+
+# --- Large raw inputs: download instructions in README.md ---
+data/prism_ppt_us_30s_2020_avg_30y/
+data/prism_tmin_us_30s_2020_avg_30y/
+data/soils/gnatsgo_tables/
+
+# --- Rebuilt by the workflow ---
+data/processed/dem_10m_utm.tif
+data/processed/slope_deg_10m.tif
+outputs/four_factor/four_factor_mask.tif
+
+# --- Public release: Google Earth-derived orchard boundaries and outputs that reproduce them ---
+data/cherry_orchards/*
+!data/cherry_orchards/README.md
+outputs/orchard_climate.gpkg
+outputs/orchard_climate.csv
+outputs/suitability/orchard_points_climate.csv
+outputs/four_factor/four_factor_suitability_map.png
+outputs/slope/slope_suitability_map.png
+outputs/combined/combined_suitability_map.png
+outputs/group_map/

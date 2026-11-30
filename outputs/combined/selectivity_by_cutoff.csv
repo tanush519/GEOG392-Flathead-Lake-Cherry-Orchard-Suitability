@@ -1,0 +1,17 @@
+model,score_at_least,background,orchard_pct,background_pct
+Climate only,0.5,all other zone land,100.0,100.0
+Climate only,0.5,local land within 2 km of an orchard,100.0,100.0
+Climate only,0.7,all other zone land,100.0,98.1
+Climate only,0.7,local land within 2 km of an orchard,100.0,96.2
+Climate only,0.85,all other zone land,100.0,87.6
+Climate only,0.85,local land within 2 km of an orchard,100.0,94.1
+Climate only,0.95,all other zone land,99.8,58.5
+Climate only,0.95,local land within 2 km of an orchard,99.8,78.0
+Combined: drainage 50 / pH 50,0.5,all other zone land,99.9,93.2
+Combined: drainage 50 / pH 50,0.5,local land within 2 km of an orchard,99.9,95.9
+Combined: drainage 50 / pH 50,0.7,all other zone land,99.5,76.3
+Combined: drainage 50 / pH 50,0.7,local land within 2 km of an orchard,99.5,92.5
+Combined: drainage 50 / pH 50,0.85,all other zone land,86.1,63.0
+Combined: drainage 50 / pH 50,0.85,local land within 2 km of an orchard,86.1,71.0
+Combined: drainage 50 / pH 50,0.95,all other zone land,84.6,50.7
+Combined: drainage 50 / pH 50,0.95,local land within 2 km of an orchard,84.6,65.6

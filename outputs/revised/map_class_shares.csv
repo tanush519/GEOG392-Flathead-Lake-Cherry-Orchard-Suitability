@@ -1,0 +1,7 @@
+class,original_pct_zone,recommended_pct_zone
+Lower <0.50,0.8,0.1
+Moderate 0.50-0.74,23.5,13.9
+High 0.75-0.89,11.9,23.5
+Highest >=0.90,54.3,53.0
+Excluded poor drainage,5.6,5.6
+Not rated,3.8,3.8

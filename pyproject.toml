@@ -1,0 +1,5 @@
+# Code-style settings for the GEOG 392 Group 12 workflow (formatting only; no package build).
+# Format:  black .        Check:  flake8
+[tool.black]
+line-length = 120
+target-version = ["py311"]

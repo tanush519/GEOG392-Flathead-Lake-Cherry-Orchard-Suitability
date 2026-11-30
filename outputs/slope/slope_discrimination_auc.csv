@@ -1,0 +1,13 @@
+model,background,auc,ci_low,ci_high
+"Primary: ideal 4-8%, zero at 25%",all other zone land,0.624,0.57,0.679
+"Primary: ideal 4-8%, zero at 25%",local land within 2 km of an orchard,0.654,0.603,0.703
+Stricter: zero at 20%,all other zone land,0.616,0.559,0.674
+Stricter: zero at 20%,local land within 2 km of an orchard,0.645,0.592,0.698
+Looser: zero at 35%,all other zone land,0.625,0.572,0.679
+Looser: zero at 35%,local land within 2 km of an orchard,0.655,0.605,0.703
+No flat-land penalty,all other zone land,0.586,0.541,0.633
+No flat-land penalty,local land within 2 km of an orchard,0.637,0.59,0.683
+"Primary rule, slope from 30 m DEM",all other zone land,0.61,0.551,0.67
+"Primary rule, slope from 30 m DEM",local land within 2 km of an orchard,0.644,0.589,0.696
+"Reference: flatter is better (raw slope, no scoring)",all other zone land,0.569,0.53,0.61
+"Reference: flatter is better (raw slope, no scoring)",local land within 2 km of an orchard,0.629,0.586,0.673

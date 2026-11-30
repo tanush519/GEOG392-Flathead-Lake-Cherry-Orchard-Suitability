@@ -1,0 +1,24 @@
+{
+  "method": "orchard climate envelope",
+  "tol_sd": 1.0,
+  "weights": {
+    "tmin_c": 0.5,
+    "ppt_mm": 0.5
+  },
+  "variables": {
+    "tmin_c": {
+      "lo": 0.2199999988079071,
+      "hi": 1.399999976158142,
+      "tol": 0.39153676800267007,
+      "sides": "low",
+      "n_cells": 20
+    },
+    "ppt_mm": {
+      "lo": 416.5019836425781,
+      "hi": 652.0180053710938,
+      "tol": 61.621345288315304,
+      "sides": "both",
+      "n_cells": 20
+    }
+  }
+}
